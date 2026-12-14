@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Link } from 'react-router-dom';
 import { MapPin, Mail, Phone, Send, Loader2, CheckCircle, XCircle } from 'lucide-react';
 
 const ContactForm = () => {
@@ -178,10 +177,6 @@ const ContactForm = () => {
                                     style={{ width: '100%', padding: '0.8rem 1rem', borderRadius: '8px', border: '1px solid var(--gray-300)', fontFamily: 'inherit', resize: 'vertical' }}
                                 ></textarea>
                             </div>
-
-                            <p style={{ fontSize: '0.9rem', color: 'var(--gray-700)' }}>
-                                We use your details to respond to your enquiry. Please leave medical records and sensitive health information out of your message. See our <Link to="/privacy" style={{ textDecoration: 'underline' }}>Privacy Policy</Link>.
-                            </p>
 
                             {status === 'error' && (
                                 <div style={{ color: 'red', fontSize: '0.9rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
