@@ -38,26 +38,27 @@ const PrivacyPolicy = () => {
                         <h1 style={{ marginBottom: 0, fontSize: '2.5rem' }} className="gradient-text">Privacy Policy</h1>
                     </div>
                     <p style={{ color: 'var(--text-dim)', marginBottom: '2rem', fontWeight: 500 }}>
-                        Centro-Medical Australia Pty Ltd | Last updated: 03.02.2026
+                        Centro-Medical Australia Pty Ltd (ABN 23 690 098 410) | Updated 14 December 2026
                     </p>
 
                     <div className="policy-content" style={{ color: 'var(--gray-800)', lineHeight: '1.8' }}>
                         <section style={{ marginBottom: '2rem', padding: 0 }}>
                             <h3 style={{ marginBottom: '1rem' }}>1. Introduction</h3>
                             <p>
-                                Centro-Medical Australia Pty Ltd (“we”, “us”, or “our”) is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your personal information in accordance with the <em>Privacy Act 1988 (Cth)</em> and the Australian Privacy Principles.
+                                Centro-Medical Australia Pty Ltd (“we”, “us”, or “our”) is committed to protecting your privacy. This policy explains how we handle personal information in connection with www.centro-medical.com.au and related enquiries, in accordance with the <em>Privacy Act 1988 (Cth)</em> and the Australian Privacy Principles.
                             </p>
                         </section>
 
                         <section style={{ marginBottom: '2rem', padding: 0 }}>
                             <h3 style={{ marginBottom: '1rem' }}>2. Information We Collect</h3>
-                            <p>We may collect personal information when you interact with our website, especially through our contact forms or by booking a discovery call. This includes:</p>
+                            <p>When you use our enquiry form, you provide the following information.</p>
                             <ul style={{ paddingLeft: '1.5rem', listStyle: 'disc', display: 'grid', gap: '0.5rem', marginTop: '0.5rem' }}>
                                 <li><strong>Identity Data:</strong> Full name.</li>
-                                <li><strong>Contact Data:</strong> Email address and phone number.</li>
+                                <li><strong>Contact details:</strong> Email address. If you contact us directly or arrange a call, you may also provide a phone number.</li>
                                 <li><strong>Enquiry Data:</strong> Information regarding the nature of your interest (e.g., individual, corporate, or partner enquiry).</li>
                                 <li><strong>Message Content:</strong> Any additional information you provide in the message field.</li>
                             </ul>
+                            <p style={{ marginTop: '1rem' }}>The form is for general enquiries. Please keep medical records and other sensitive health information out of your message. If we need information to respond to you, we will discuss an appropriate way to provide it.</p>
                         </section>
 
                         <section style={{ marginBottom: '2rem', padding: 0 }}>
@@ -69,41 +70,43 @@ const PrivacyPolicy = () => {
                                 <li>To provide program management and healthcare coordination services.</li>
                                 <li>To comply with legal and regulatory obligations.</li>
                             </ul>
-                            <p style={{ marginTop: '1rem' }}><strong>Note:</strong> We do not use your information for clinical medical diagnosis. As stated in our Terms, we provide coordination and management services only.</p>
+                            <p style={{ marginTop: '1rem' }}>Our team handles website enquiries. The form sends your message by email and does not determine your eligibility for services or make a clinical decision.</p>
                         </section>
 
                         <section style={{ marginBottom: '2rem', padding: 0 }}>
                             <h3 style={{ marginBottom: '1rem' }}>4. Data Security</h3>
                             <p>
-                                We take reasonable steps to protect your personal information from unauthorized access, loss, or misuse. Information submitted through our contact form is processed using the Resend email service and delivered to our secure internal email system.
+                                We take reasonable steps to protect your personal information from unauthorized access, loss, or misuse. Vercel hosts the website, and Resend delivers your form submission to our enquiry inbox. We keep information for as long as needed for the purposes described in this policy and for applicable legal or recordkeeping obligations.
                             </p>
                         </section>
 
                         <section style={{ marginBottom: '2rem', padding: 0 }}>
                             <h3 style={{ marginBottom: '1rem' }}>5. Disclosure of Information</h3>
-                            <p>We do not sell or rent our email lists to third parties. We may disclose your information to:</p>
+                            <p>We may disclose your information to the following recipients as needed.</p>
                             <ul style={{ paddingLeft: '1.5rem', listStyle: 'disc', display: 'grid', gap: '0.5rem', marginTop: '0.5rem' }}>
-                                <li>Relevant third-party healthcare practitioners (only with your explicit consent or as part of a coordinated program).</li>
+                                <li>Relevant healthcare practitioners where you consent or another legal basis permits disclosure.</li>
                                 <li>Service providers who assist in our business operations (e.g., IT hosting and email services).</li>
                                 <li>Government or law enforcement bodies where required by law.</li>
                             </ul>
+                            <p style={{ marginTop: '1rem' }}>Vercel and Resend may process information in the United States. You can learn more from the <a href="https://vercel.com/legal/dpa">Vercel data processing terms</a> and the <a href="https://resend.com/legal/subprocessors">Resend subprocessor list</a>.</p>
                         </section>
 
                         <section style={{ marginBottom: '2rem', padding: 0 }}>
-                            <h3 style={{ marginBottom: '1rem' }}>6. Cookies and Tracking</h3>
+                            <h3 style={{ marginBottom: '1rem' }}>6. Cookies and External Content</h3>
                             <p>
-                                Our website may use cookies to improve user experience and analyze traffic. You can adjust your browser settings to refuse cookies, though some parts of the site may not function properly as a result.
+                                This website does not set analytics or advertising cookies. Vercel receives technical request information such as your IP address and browser details to deliver the site. Your browser also connects to Google Fonts and, on some blog pages, Unsplash to load fonts and images. Those requests disclose technical connection information to the respective provider.
                             </p>
                         </section>
 
                         <section style={{ marginBottom: '2rem', padding: 0 }}>
-                            <h3 style={{ marginBottom: '1rem' }}>7. Your Rights</h3>
+                            <h3 style={{ marginBottom: '1rem' }}>7. Access, Correction and Complaints</h3>
                             <p>Under the Privacy Act, you have the right to:</p>
                             <ul style={{ paddingLeft: '1.5rem', listStyle: 'disc', display: 'grid', gap: '0.5rem', marginTop: '0.5rem' }}>
                                 <li>Access the personal information we hold about you.</li>
                                 <li>Request correction of inaccurate or incomplete data.</li>
-                                <li>Request the deletion of your data (under certain circumstances).</li>
+                                <li>Raise a privacy concern or make a complaint about how we handled your personal information.</li>
                             </ul>
+                            <p style={{ marginTop: '1rem' }}>Use the contact details below to make a request or lodge a complaint. We will review the matter and respond. If you are dissatisfied with our response, you can contact the <a href="https://www.oaic.gov.au/privacy/privacy-complaints">Office of the Australian Information Commissioner</a>.</p>
                         </section>
 
                         <section style={{ marginBottom: '2rem', padding: 0 }}>
